@@ -3,16 +3,25 @@ name: Generate GitHub Contribution Snake
 on:
   schedule:
     - cron: "0 0 * * *"
+      timezone: "America/Cuiaba"
 
   workflow_dispatch:
 
   push:
     branches:
       - main
+    paths:
+      - .github/workflows/snake.yml
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
 
 jobs:
   generate:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Generate Snake
