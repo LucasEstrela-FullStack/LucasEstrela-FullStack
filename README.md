@@ -8,7 +8,7 @@
 
 [Português (Brasil)](README.pt-BR.md)
 
-**Full-stack developer focused on geospatial tools and applied AI**<br>
+**Full-stack developer focused on software engineering and AI engineering**<br>
 Software engineering student · Cuiabá, Brazil
 
 [![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LucasEstrela-FullStack)
@@ -17,11 +17,13 @@ Software engineering student · Cuiabá, Brazil
 [![Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-1E3A8A?style=for-the-badge)](https://lattes.cnpq.br/1736536373772473)
 [![Email](https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:l1abreuestrela@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=2800&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Full+stack+development;Geospatial+tools+%26+automation;Applied+AI+%26+local+RAG;Mobile+development" width="520" alt="Full stack development, geospatial tools and automation, applied AI and local RAG, and mobile development">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=2800&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Software+engineering;Applied+AI+engineering;Full-stack+development;Local+RAG+and+automation" width="520" alt="Software engineering, Applied AI engineering, Full-stack development, Local RAG and automation">
 
 </div>
 
-I'm a full-stack developer at WCOGEO. I build monitoring dashboards and automate geospatial data transfers, validation, and documentation. I've supported TOTVS Protheus in production, programmed competition robots, and built AI tools for document search and learning.
+I study software engineering and build full-stack applications and AI-powered tools. My projects include a local RAG pipeline that answers questions about PDFs with page citations, an adaptive tutoring prototype, and a microservices platform with distributed tracing.
+
+At WCOGEO, I build dashboards and automate geospatial data workflows. I’ve also supported TOTVS Protheus in production and programmed competition robots.
 
 ## 🚀 Selected projects
 
@@ -30,54 +32,23 @@ I'm a full-stack developer at WCOGEO. I build monitoring dashboards and automate
     <td width="50%" valign="top">
       <a href="https://github.com/LucasEstrela-FullStack/ADIA-Framework-IA"><img src="https://github-stats-extended.vercel.app/api/pin/?username=LucasEstrela-FullStack&amp;repo=ADIA-Framework-IA&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="ADIA Framework GitHub card"></a>
       <br>🎓 <strong><a href="https://github.com/LucasEstrela-FullStack/ADIA-Framework-IA">ADIA Framework</a></strong>
-      <br>Research prototype that adjusts AI tutoring support.
+      <br>Research prototype that adjusts how much help an AI tutor offers during algebra exercises.
       <br><code>Python</code> · <code>FastAPI</code> · <code>React</code> · <code>Ollama</code>
       <br><a href="https://github.com/LucasEstrela-FullStack/ADIA-Framework">Research portal</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/KauaMarques-js/sulco"><img src="https://github-stats-extended.vercel.app/api/pin/?username=KauaMarques-js&amp;repo=sulco&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="Sulco · Data Beat GitHub card"></a>
-      <br>🎧 <strong><a href="https://github.com/KauaMarques-js/sulco">Sulco · Data Beat</a></strong>
-      <br>Turns NASA GISTEMP v4 temperature anomalies into music.
-      <br><code>Next.js</code> · <code>React</code> · <code>TypeScript</code>
-      <br><a href="https://www.spaceappschallenge.org/2026/find-a-team/data-beat/">NASA team page</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LucasEstrela-FullStack/AirMetrics"><img src="https://github-stats-extended.vercel.app/api/pin/?username=LucasEstrela-FullStack&amp;repo=AirMetrics&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="AirMetrics GitHub card"></a>
-      <br>🌬️ <strong><a href="https://github.com/LucasEstrela-FullStack/AirMetrics">AirMetrics</a></strong>
-      <br>Mobile air quality prototype. 🥈 2nd place in Cuiabá.
-      <br><code>React Native</code> · <code>Expo</code> · <code>TypeScript</code>
-      <br><a href="https://lucas-estrela.vercel.app/projetos/airmetrics">Case study</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LucasEstrela-FullStack/AgroPulse"><img src="https://github-stats-extended.vercel.app/api/pin/?username=LucasEstrela-FullStack&amp;repo=AgroPulse&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="AgroPulse GitHub card"></a>
-      <br>🛰️ <strong><a href="https://github.com/LucasEstrela-FullStack/AgroPulse">AgroPulse</a></strong>
-      <br>Explores satellite data and AI for agricultural decisions.
-      <br><code>Next.js</code> · <code>TypeScript</code> · <code>Copernicus Sentinel</code>
-      <br><a href="https://taikai.network/copernicuslac-panama/hackathons/seguridad-alimentaria-2026/projects/cmpg5ae1o00gorr2rd97nyv5w/idea">Official submission</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/LucasEstrela-FullStack/rag-orchestration"><img src="https://github-stats-extended.vercel.app/api/pin/?username=LucasEstrela-FullStack&amp;repo=rag-orchestration&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="RAG orchestration GitHub card"></a>
       <br>📄 <strong><a href="https://github.com/LucasEstrela-FullStack/rag-orchestration">RAG orchestration</a></strong>
-      <br>Answers questions about local PDFs, cites pages, and retries failed steps.
+      <br>Local RAG pipeline that answers questions about PDFs, cites source pages, and retries failed steps.
       <br><code>Python</code> · <code>Ollama</code> · <code>Qdrant</code> · <code>Inngest</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/LucasEstrela-FullStack/node-microservices-platform"><img src="https://github-stats-extended.vercel.app/api/pin/?username=LucasEstrela-FullStack&amp;repo=node-microservices-platform&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="Node.js microservices GitHub card"></a>
       <br>🧩 <strong><a href="https://github.com/LucasEstrela-FullStack/node-microservices-platform">Node.js microservices</a></strong>
       <br>Separate order and invoicing services with distributed tracing.
       <br><code>Fastify</code> · <code>RabbitMQ</code> · <code>Kong</code> · <code>OpenTelemetry</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LucasEstrela-FullStack/Vaultix-Security"><img src="https://github-stats-extended.vercel.app/api/pin/?username=LucasEstrela-FullStack&amp;repo=Vaultix-Security&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="Vaultix Security GitHub card"></a>
-      <br>🛡️ <strong><a href="https://github.com/LucasEstrela-FullStack/Vaultix-Security">Vaultix Security</a></strong>
-      <br>Mobile prototype for children's digital safety.
-      <br><code>React Native</code> · <code>Expo</code> · <code>TypeScript</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/LucasEstrela-FullStack/StreakFiT-BackEnd"><img src="https://github-stats-extended.vercel.app/api/pin/?username=LucasEstrela-FullStack&amp;repo=StreakFiT-BackEnd&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="StreakFiT GitHub card"></a>
@@ -85,6 +56,37 @@ I'm a full-stack developer at WCOGEO. I build monitoring dashboards and automate
       <br>AI-assisted workout planning.
       <br><code>Next.js</code> · <code>Fastify</code> · <code>PostgreSQL</code> · <code>Gemini</code>
       <br><a href="https://github.com/LucasEstrela-FullStack/StreakFiT-FrontEnd">Frontend</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KauaMarques-js/sulco"><img src="https://github-stats-extended.vercel.app/api/pin/?username=KauaMarques-js&amp;repo=sulco&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="Sulco · Data Beat GitHub card"></a>
+      <br>🎧 <strong><a href="https://github.com/KauaMarques-js/sulco">Sulco · Data Beat</a></strong>
+      <br>Turns NASA GISTEMP v4 temperature anomalies into music.
+      <br><code>Next.js</code> · <code>React</code> · <code>TypeScript</code>
+      <br><a href="https://www.spaceappschallenge.org/2026/find-a-team/data-beat/">NASA team page</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LucasEstrela-FullStack/AirMetrics"><img src="https://github-stats-extended.vercel.app/api/pin/?username=LucasEstrela-FullStack&amp;repo=AirMetrics&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="AirMetrics GitHub card"></a>
+      <br>🌬️ <strong><a href="https://github.com/LucasEstrela-FullStack/AirMetrics">AirMetrics</a></strong>
+      <br>Mobile air quality prototype. 🥈 2nd place in Cuiabá.
+      <br><code>React Native</code> · <code>Expo</code> · <code>TypeScript</code>
+      <br><a href="https://lucas-estrela.vercel.app/projetos/airmetrics">Case study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LucasEstrela-FullStack/AgroPulse"><img src="https://github-stats-extended.vercel.app/api/pin/?username=LucasEstrela-FullStack&amp;repo=AgroPulse&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="AgroPulse GitHub card"></a>
+      <br>🛰️ <strong><a href="https://github.com/LucasEstrela-FullStack/AgroPulse">AgroPulse</a></strong>
+      <br>Explores satellite data and AI for agricultural decisions.
+      <br><code>Next.js</code> · <code>TypeScript</code> · <code>Copernicus Sentinel</code>
+      <br><a href="https://taikai.network/copernicuslac-panama/hackathons/seguridad-alimentaria-2026/projects/cmpg5ae1o00gorr2rd97nyv5w/idea">Official submission</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LucasEstrela-FullStack/Vaultix-Security"><img src="https://github-stats-extended.vercel.app/api/pin/?username=LucasEstrela-FullStack&amp;repo=Vaultix-Security&amp;theme=dark&amp;bg_color=0B1220&amp;border_color=3B82F6&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA" width="400" alt="Vaultix Security GitHub card"></a>
+      <br>🛡️ <strong><a href="https://github.com/LucasEstrela-FullStack/Vaultix-Security">Vaultix Security</a></strong>
+      <br>Mobile prototype for children's digital safety.
+      <br><code>React Native</code> · <code>Expo</code> · <code>TypeScript</code>
     </td>
   </tr>
 </table>
@@ -126,11 +128,11 @@ I'm a full-stack developer at WCOGEO. I build monitoring dashboards and automate
 ### 2026
 
 - 🥇 **Hackathon SESI Experience** · FiveWise took 1st place in Cuiabá with GapWise, our workforce absenteeism analytics prototype. [Official result and my comments](https://sesimt.ind.br/noticias/6737/time-vencedor-do-hackathon-sesi-experience-garante-vaga-em-missao-tecnica-internacional-para-lisboa)
-- 🎧 **NASA Space Apps Challenge 2026** · Competed in Cuiabá with **Data Beat**. We built **Sulco** for *The Earth Information Jukebox* challenge. [NASA team page](https://www.spaceappschallenge.org/2026/find-a-team/data-beat/) · [GitHub](https://github.com/KauaMarques-js/sulco)
+- 🥈 **NASA Space Apps Challenge 2026** · My team, **Data Beat**, placed **2nd in Cuiabá**. We built **Sulco** for *The Earth Information Jukebox* challenge. [NASA team page](https://www.spaceappschallenge.org/2026/find-a-team/data-beat/) · [GitHub](https://github.com/KauaMarques-js/sulco)
 - 🧾 **HackaLucas · HackStars Batch #4** · **Team 3 placed 4th** in Lucas do Rio Verde. Our prototype for Sicredi tracked outstanding accounting items and kept a month-by-month history. [Event coverage](https://panoramamt.com.br/noticias/jovens-transformam-cinco-desafios-empresariais-em-solucoes-inovadoras-durante-hacka-lucas-93675b)
-- 🛰️ **CopernicusLAC Panama Hackathon · Food Security Edition** · Registered our team and helped build AgroPulse for the online event. [Official submission](https://taikai.network/copernicuslac-panama/hackathons/seguridad-alimentaria-2026/projects/cmpg5ae1o00gorr2rd97nyv5w/idea)
+- 🛰️ **CopernicusLAC Panama Hackathon · Food Security Edition** · Our team placed **20th across Latin America** with AgroPulse. I registered the team and helped build the project. [Official submission](https://taikai.network/copernicuslac-panama/hackathons/seguridad-alimentaria-2026/projects/cmpg5ae1o00gorr2rd97nyv5w/idea)
 - 📦 **HackStars Batch #2** · Helped build BioLOG in 48 hours for the delivery and parcel logistics challenge from Biológica Farmácia de Manipulação. [Event recap](https://lucas-estrela.vercel.app/eventos#hackstars)
-- 🛡️ **Hacker Hero** · Helped build Vaultix Security, a mobile prototype for protecting children and teens online. [Event recap](https://lucas-estrela.vercel.app/eventos#hacker-hero) · [GitHub](https://github.com/LucasEstrela-FullStack/Vaultix-Security)
+- 🛡️ **Hacker Hero** · I placed **10th** with Vaultix Security, a mobile prototype I helped build to protect children and teens online. [Event recap](https://lucas-estrela.vercel.app/eventos#hacker-hero) · [GitHub](https://github.com/LucasEstrela-FullStack/Vaultix-Security)
 - 💬 **Sebrae Hacking · 4th edition** · Attended talks and panels in Cuiabá. [Event recap](https://lucas-estrela.vercel.app/eventos#sebrae-hacking)
 - 🌍 **Web Summit Lisbon** · Attended as part of FiveWise on the Sebrae MT technical mission. [SESI Mato Grosso](https://sesimt.ind.br/noticias/6877/startup-vencedora-do-hackathon-sesi-experience-amplia-perspectivas-de-negocios-em-conferencia-em-portugal)
 
