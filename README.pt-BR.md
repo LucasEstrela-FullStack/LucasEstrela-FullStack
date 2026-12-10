@@ -285,8 +285,12 @@ Na WCOGEO, crio painéis e automatizo fluxos de dados geoespaciais. Também já 
 ### Estatísticas do GitHub
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=LucasEstrela-FullStack&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=2563EB" alt="Estatísticas de contribuições no GitHub">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LucasEstrela-FullStack&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=38BDF8&amp;text_color=CBD5E1" alt="Linguagens nos meus repositórios do GitHub">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=LucasEstrela-FullStack&amp;show_icons=true&amp;count_private=true&amp;hide=issues,contribs&amp;show=prs_merged,prs_merged_percentage&amp;locale=pt-br&amp;theme=dark&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=2563EB" alt="Estatísticas de contribuições no GitHub">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LucasEstrela-FullStack&amp;layout=compact&amp;locale=pt-br&amp;theme=dark&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=38BDF8&amp;text_color=CBD5E1" alt="Linguagens nos meus repositórios do GitHub">
+</p>
+
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=LucasEstrela-FullStack&amp;locale=pt_BR&amp;theme=dark&amp;hide_border=true&amp;background=0B1220&amp;ring=38BDF8&amp;fire=38BDF8&amp;currStreakLabel=38BDF8&amp;sideLabels=CBD5E1&amp;currStreakNum=CBD5E1&amp;sideNums=CBD5E1&amp;dates=94A3B8&amp;stroke=1E3A8A" alt="Sequência de contribuições no GitHub">
 </p>
 
 ### Músicas tocadas recentemente
